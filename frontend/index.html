@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Breach Notifier</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main>
+    <h1>Breach Notifier</h1>
+    <p class="sub">Check whether an email appeared in a known data breach.</p>
+
+    <form id="checkForm">
+      <input type="email" id="emailInput" placeholder="name@example.com" required />
+      <button type="submit">Run check</button>
+    </form>
+
+    <p id="error"></p>
+
+    <section id="results" hidden>
+      <h2 id="headline"></h2>
+      <div id="ledger"></div>
+      <h2>What to do about it</h2>
+      <pre id="advice"></pre>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
