@@ -2,7 +2,7 @@
 A Node.js/Express and frontend web project that checks email/account entries against mock breach data and builds simple remediation tips based on what data types were exposed.
 
 ## Demonstration Video
-- YouTube: `https://youtu.be/F6VnX7IFpkI` 
+- YouTube: https://youtu.be/F6VnX7IFpkI 
 
 ## How It Works
 - Uses a deterministic mock data layer (`mockData.js` and `breachService.js`) so you can test and develop offline without external APIs or API costs.
